@@ -85,7 +85,7 @@ The dashboard presents the main findings from this analysis, covering monthly re
 
 ### Dashboard Screenshot
 
-![Dashboard Screenshot](Dashboard/Usage_Trends_and_Growth_Analysis_Bikshare_Dataset.png)
+![Dashboard Screenshot](Dashboard/Usage_Trends_and_Growth_Analysis_Bikeshare_Dataset.png)
 
 ## Business Implications
 
